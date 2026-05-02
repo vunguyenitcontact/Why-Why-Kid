@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #FFF8F0;
+  --color-foreground: #2D2D2D;
+
+  /* Primary palette */
+  --color-primary-50: #FFF7ED;
+  --color-primary-100: #FFEDD5;
+  --color-primary-200: #FED7AA;
+  --color-primary-300: #FDBA74;
+  --color-primary-400: #FB923C;
+  --color-primary-500: #F97316;
+  --color-primary-600: #EA580C;
+  --color-primary-700: #C2410C;
+  --color-primary-800: #9A3412;
+  --color-primary-900: #7C2D12;
+
+  /* Secondary — sky blue */
+  --color-secondary-50: #F0F9FF;
+  --color-secondary-100: #E0F2FE;
+  --color-secondary-200: #BAE6FD;
+  --color-secondary-300: #7DD3FC;
+  --color-secondary-400: #38BDF8;
+  --color-secondary-500: #118AB2;
+  --color-secondary-600: #0E7490;
+  --color-secondary-700: #0C5E75;
+  --color-secondary-800: #155E75;
+  --color-secondary-900: #164E63;
+
+  /* Accent — leaf green */
+  --color-accent-50: #ECFDF5;
+  --color-accent-100: #D1FAE5;
+  --color-accent-200: #A7F3D0;
+  --color-accent-300: #6EE7B7;
+  --color-accent-400: #34D399;
+  --color-accent-500: #06D6A0;
+  --color-accent-600: #059669;
+  --color-accent-700: #047857;
+  --color-accent-800: #065F46;
+  --color-accent-900: #064E3B;
+
+  /* Topic colors */
+  --color-topic-animals: #F78C6B;
+  --color-topic-space: #6366F1;
+  --color-topic-body: #EC4899;
+  --color-topic-nature: #10B981;
+  --color-topic-weather: #06B6D4;
+  --color-topic-food: #F97316;
+  --color-topic-emotions: #8B5CF6;
+  --color-topic-daily: #14B8A6;
+
+  /* Topic backgrounds */
+  --color-topic-bg-animals: #FFF3ED;
+  --color-topic-bg-space: #F0EDFF;
+  --color-topic-bg-body: #FFF0F3;
+  --color-topic-bg-nature: #E8FAF0;
+  --color-topic-bg-weather: #E8F4FD;
+  --color-topic-bg-food: #FFF8E8;
+  --color-topic-bg-emotions: #F5F0FF;
+  --color-topic-bg-daily: #E8FAF0;
+
+  /* Fonts */
+  --font-display: 'Quicksand', sans-serif;
+  --font-body: 'Nunito', sans-serif;
+
+  /* Custom radii */
+  --radius-kid: 1rem;
+  --radius-kid-lg: 1.5rem;
+  --radius-kid-xl: 2rem;
+
+  /* Custom font sizes */
+  --text-kid-sm: 0.9rem;
+  --text-kid-base: 1.1rem;
+  --text-kid-lg: 1.4rem;
+  --text-kid-xl: 1.8rem;
+  --text-kid-2xl: 2.2rem;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+/* Smooth transitions globally */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Respect motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Safe area for mobile bottom nav */
+:root {
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}

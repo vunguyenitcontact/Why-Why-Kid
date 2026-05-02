@@ -1,0 +1,160 @@
+import type { Question } from "@/types/question";
+
+export const animalQuestions: Question[] = [
+  {
+    id: "q-animals-001",
+    topicSlug: "animals",
+    question: { vi: "Tại sao mèo kêu gừ gừ?", en: "Why do cats purr?" },
+    explanation: {
+      vi: "Khi mèo cảm thấy vui vẻ và thoải mái, chúng sẽ kêu gừ gừ. Âm thanh này đến từ các cơ ở cổ họng mèo rung rất nhanh. Thật kỳ diệu là tiếng gừ gừ còn giúp mèo tự chữa lành khi bị đau nữa đấy!",
+      en: "When cats feel happy and comfortable, they purr. This sound comes from muscles in their throat vibrating very quickly. The amazing thing is that purring can even help cats heal when they're hurt!",
+    },
+    story: {
+      vi: "Hãy tưởng tượng bạn ôm một chú mèo mềm mại trên đùi. Khi bạn nhẹ nhàng vuốt ve, chú mèo bắt đầu kêu gừ gừ. Đó là cách mèo nói 'Mình rất vui khi ở bên bạn!'",
+      en: "Imagine holding a soft, fluffy cat on your lap. As you gently pet it, the cat starts to purr. That's the cat's way of saying 'I'm so happy to be with you!'",
+    },
+    funFact: {
+      vi: "Mèo có thể kêu gừ gừ khoảng 26 lần mỗi giây! Nhanh hơn cả cánh quạt quay!",
+      en: "Cats can purr about 26 times per second! That's faster than a fan spinning!",
+    },
+    vocabulary: [
+      { id: "vocab-purr", word: { vi: "gừ gừ", en: "purr" }, definition: { vi: "Âm thanh nhẹ nhàng mèo tạo ra khi vui.", en: "A soft rumbling sound cats make when happy." }, example: { vi: "Chú mèo kêu gừ gừ khi được vuốt ve.", en: "The cat purred when it was petted." }, pronunciation: { vi: "gừ gừ", en: "purr" } },
+      { id: "vocab-vibrate", word: { vi: "rung", en: "vibrate" }, definition: { vi: "Chuyển động qua lại rất nhanh.", en: "To move back and forth very quickly." }, example: { vi: "Điện thoại rung khi có tin nhắn.", en: "The phone vibrates when a message comes." }, pronunciation: { vi: "rung", en: "VY-brayt" } },
+      { id: "vocab-throat", word: { vi: "cổ họng", en: "throat" }, definition: { vi: "Phần bên trong cổ, nơi thức ăn và không khí đi qua.", en: "The inside part of your neck where food and air pass through." }, example: { vi: "Mèo tạo tiếng gừ gừ từ cổ họng.", en: "Cats make purring sounds from their throat." }, pronunciation: { vi: "cổ họng", en: "throht" } },
+    ],
+    experiment: {
+      title: { vi: "Thí nghiệm: Cảm nhận rung động!", en: "Experiment: Feel the vibration!" },
+      materials: [{ vi: "Đôi tay của bạn", en: "Your hands" }, { vi: "Cổ họng của bạn", en: "Your throat" }],
+      steps: [
+        { vi: "Đặt tay lên cổ họng của bạn.", en: "Put your hand on your throat." },
+        { vi: "Giờ hãy ngân nga một bài hát.", en: "Now hum a song." },
+        { vi: "Bạn có cảm thấy rung không? Mèo cũng rung như vậy khi kêu gừ gừ!", en: "Can you feel the vibration? Cats vibrate like that when they purr!" },
+      ],
+      safetyNote: { vi: "Thí nghiệm này rất an toàn! Bạn tự làm được luôn.", en: "This experiment is very safe! You can do it on your own." },
+      whatHappens: { vi: "Khi bạn ngân nga, dây thanh quản trong cổ họng rung và tạo ra âm thanh — giống như mèo kêu gừ gừ!", en: "When you hum, your vocal cords vibrate and make sound — just like a cat purring!" },
+      estimatedMinutes: 2,
+      requiresSupervision: false,
+    },
+    illustration: { src: "/images/placeholders/placeholder-animals.svg", alt: { vi: "Mèo kêu gừ gừ", en: "A purring cat" }, width: 600, height: 400 },
+    ageRange: { min: 4, max: 10 },
+    difficulty: "easy",
+    tags: ["cat", "mèo", "sound", "âm thanh"],
+    relatedQuestionIds: ["q-animals-002", "q-animals-003"],
+    status: "published",
+    order: 1,
+  },
+  {
+    id: "q-animals-002",
+    topicSlug: "animals",
+    question: { vi: "Tại sao chó vẫy đuôi?", en: "Why do dogs wag their tails?" },
+    explanation: {
+      vi: "Chó vẫy đuôi để nói chuyện với chúng ta! Khi đuôi vẫy nhanh, chó đang rất vui. Khi đuôi vẫy chậm, chó đang tò mò. Đuôi là cách chó biểu lộ cảm xúc, giống như nụ cười của con người vậy!",
+      en: "Dogs wag their tails to talk to us! When the tail wags fast, the dog is very happy. When it wags slowly, the dog is curious. A tail is how dogs show feelings, just like a human smile!",
+    },
+    story: {
+      vi: "Bạn về đến nhà sau một ngày đi học. Chú chó nhà bạn chạy ra đón, đuôi vẫy tít không ngừng. Đó là cách chú chó nói 'Mình nhớ bạn lắm! Bạn về rồi, vui quá!'",
+      en: "You come home after a day at school. Your dog runs to greet you, tail wagging wildly. That's your dog's way of saying 'I missed you so much! You're back, yay!'",
+    },
+    funFact: {
+      vi: "Chó vẫy đuôi sang bên phải nhiều hơn khi chúng vui, và sang bên trái khi lo lắng!",
+      en: "Dogs wag their tails more to the right when happy, and more to the left when worried!",
+    },
+    vocabulary: [
+      { id: "vocab-wag", word: { vi: "vẫy", en: "wag" }, definition: { vi: "Đưa qua đưa lại nhanh.", en: "To move quickly from side to side." }, example: { vi: "Chú chó vẫy đuôi khi vui.", en: "The dog wags its tail when happy." } },
+      { id: "vocab-emotion", word: { vi: "cảm xúc", en: "emotion" }, definition: { vi: "Những gì bạn cảm thấy bên trong, như vui, buồn, sợ.", en: "What you feel inside, like happy, sad, or scared." }, example: { vi: "Chó biểu lộ cảm xúc bằng đuôi.", en: "Dogs show emotions with their tails." } },
+      { id: "vocab-curious", word: { vi: "tò mò", en: "curious" }, definition: { vi: "Muốn biết thêm về một điều gì đó.", en: "Wanting to know more about something." }, example: { vi: "Con mèo tò mò nhìn con bướm.", en: "The curious cat watched the butterfly." } },
+    ],
+    illustration: { src: "/images/placeholders/placeholder-animals.svg", alt: { vi: "Chó vẫy đuôi", en: "Dog wagging tail" }, width: 600, height: 400 },
+    ageRange: { min: 4, max: 10 },
+    difficulty: "easy",
+    tags: ["dog", "chó", "tail", "emotions"],
+    relatedQuestionIds: ["q-animals-001", "q-animals-003"],
+    status: "published",
+    order: 2,
+  },
+  {
+    id: "q-animals-003",
+    topicSlug: "animals",
+    question: { vi: "Tại sao cá không chìm khi ngủ?", en: "Why don't fish sink when they sleep?" },
+    explanation: {
+      vi: "Cá có một chiếc bong bóng đặc biệt bên trong cơ thể gọi là bong bóng bơi. Chiếc bong bóng này giúp cá nổi mà không cần bơi liên tục. Khi ngủ, cá vẫn nổi nhờ bong bóng bơi này!",
+      en: "Fish have a special balloon inside their body called a swim bladder. This balloon helps fish float without swimming all the time. When they sleep, fish still float thanks to this swim bladder!",
+    },
+    story: {
+      vi: "Hãy tưởng tượng bạn đang nổi trong hồ bơi bằng phao. Dù bạn không bơi, phao vẫn giữ bạn nổi. Bong bóng bơi của cá giống như chiếc phao bên trong cơ thể chúng vậy!",
+      en: "Imagine floating in a pool with a pool float. Even when you're not swimming, the float keeps you up. A fish's swim bladder is like a pool float inside its body!",
+    },
+    funFact: {
+      vi: "Một số loài cá ngủ mà mắt vẫn mở vì chúng không có mí mắt!",
+      en: "Some fish sleep with their eyes open because they don't have eyelids!",
+    },
+    vocabulary: [
+      { id: "vocab-swim-bladder", word: { vi: "bong bóng bơi", en: "swim bladder" }, definition: { vi: "Túi khí bên trong cá giúp cá nổi.", en: "An air sac inside fish that helps them float." }, example: { vi: "Bong bóng bơi giúp cá nổi dễ dàng.", en: "The swim bladder helps fish float easily." } },
+      { id: "vocab-float", word: { vi: "nổi", en: "float" }, definition: { vi: "Ở trên mặt nước mà không chìm.", en: "To stay on top of water without sinking." }, example: { vi: "Chiếc thuyền nổi trên sông.", en: "The boat floats on the river." } },
+    ],
+    illustration: { src: "/images/placeholders/placeholder-animals.svg", alt: { vi: "Cá ngủ dưới nước", en: "Fish sleeping underwater" }, width: 600, height: 400 },
+    ageRange: { min: 5, max: 10 },
+    difficulty: "medium",
+    tags: ["fish", "cá", "ocean", "sleep"],
+    relatedQuestionIds: ["q-animals-001", "q-animals-004"],
+    status: "published",
+    order: 3,
+  },
+  {
+    id: "q-animals-004",
+    topicSlug: "animals",
+    question: { vi: "Tại sao chim có thể bay?", en: "Why can birds fly?" },
+    explanation: {
+      vi: "Chim có thể bay nhờ ba điều đặc biệt: xương rỗng rất nhẹ, cánh có hình dạng đặc biệt giúp nâng lên, và cơ ngực rất khỏe để vỗ cánh. Lông vũ cũng giúp chim lướt qua không khí dễ dàng!",
+      en: "Birds can fly because of three special things: hollow bones that are very light, wings shaped to lift them up, and strong chest muscles to flap. Feathers also help birds glide through the air easily!",
+    },
+    story: {
+      vi: "Bạn có bao giờ xếp máy bay giấy chưa? Cánh giấy giúp máy bay lướt trong không khí. Cánh chim cũng hoạt động giống vậy — nhưng chim còn biết vỗ cánh để bay cao hơn!",
+      en: "Have you ever made a paper airplane? The paper wings help it glide through the air. Bird wings work the same way — but birds can also flap their wings to fly even higher!",
+    },
+    funFact: {
+      vi: "Chim ruồi vỗ cánh lên đến 80 lần mỗi giây! Nhanh đến mức mắt thường không nhìn thấy!",
+      en: "Hummingbirds flap their wings up to 80 times per second! So fast you can't even see them!",
+    },
+    vocabulary: [
+      { id: "vocab-hollow", word: { vi: "rỗng", en: "hollow" }, definition: { vi: "Trống bên trong, không đặc.", en: "Empty inside, not solid." }, example: { vi: "Xương chim rỗng nên rất nhẹ.", en: "Bird bones are hollow, so they're very light." } },
+      { id: "vocab-feather", word: { vi: "lông vũ", en: "feather" }, definition: { vi: "Phần mềm bao phủ cơ thể chim.", en: "Soft covering on a bird's body." }, example: { vi: "Lông vũ giúp chim bay và giữ ấm.", en: "Feathers help birds fly and stay warm." } },
+      { id: "vocab-flap", word: { vi: "vỗ (cánh)", en: "flap" }, definition: { vi: "Đưa cánh lên xuống.", en: "To move wings up and down." }, example: { vi: "Chim vỗ cánh để bay lên.", en: "Birds flap their wings to fly up." } },
+    ],
+    illustration: { src: "/images/placeholders/placeholder-animals.svg", alt: { vi: "Chim đang bay", en: "Bird flying" }, width: 600, height: 400 },
+    ageRange: { min: 4, max: 10 },
+    difficulty: "easy",
+    tags: ["bird", "chim", "fly", "wings"],
+    relatedQuestionIds: ["q-animals-003", "q-animals-005"],
+    status: "published",
+    order: 4,
+  },
+  {
+    id: "q-animals-005",
+    topicSlug: "animals",
+    question: { vi: "Tại sao thỏ có tai dài?", en: "Why do rabbits have long ears?" },
+    explanation: {
+      vi: "Tai dài giúp thỏ nghe rõ tiếng động từ rất xa để tránh nguy hiểm. Tai thỏ còn giúp điều hòa thân nhiệt — khi nóng, máu chảy qua tai tỏa nhiệt ra ngoài, giống như quạt tự nhiên vậy!",
+      en: "Long ears help rabbits hear sounds from very far away to stay safe. Rabbit ears also help control body temperature — when it's hot, blood flows through the ears and releases heat, like a natural fan!",
+    },
+    story: {
+      vi: "Bạn có bao giờ để tay sau tai để nghe rõ hơn không? Tai thỏ giống như hai chiếc ăng-ten lớn, giúp chúng nghe thấy cả tiếng lá rơi nhẹ!",
+      en: "Have you ever cupped your hand behind your ear to hear better? Rabbit ears are like two big antennas that help them hear even a soft leaf falling!",
+    },
+    funFact: {
+      vi: "Tai thỏ có thể xoay 270 độ! Chúng có thể nghe âm thanh từ mọi hướng mà không cần quay đầu!",
+      en: "Rabbit ears can rotate 270 degrees! They can hear sounds from every direction without turning their heads!",
+    },
+    vocabulary: [
+      { id: "vocab-temperature", word: { vi: "thân nhiệt", en: "body temperature" }, definition: { vi: "Độ nóng hoặc lạnh bên trong cơ thể.", en: "How warm or cool your body is inside." }, example: { vi: "Tai thỏ giúp điều hòa thân nhiệt.", en: "Rabbit ears help control body temperature." } },
+      { id: "vocab-antenna", word: { vi: "ăng-ten", en: "antenna" }, definition: { vi: "Thiết bị dùng để thu tín hiệu.", en: "A device used to pick up signals." }, example: { vi: "Tai thỏ giống như ăng-ten thu âm thanh.", en: "Rabbit ears are like antennas for catching sounds." } },
+    ],
+    illustration: { src: "/images/placeholders/placeholder-animals.svg", alt: { vi: "Thỏ tai dài", en: "Rabbit with long ears" }, width: 600, height: 400 },
+    ageRange: { min: 4, max: 10 },
+    difficulty: "easy",
+    tags: ["rabbit", "thỏ", "ears", "hearing"],
+    relatedQuestionIds: ["q-animals-004", "q-animals-002"],
+    status: "published",
+    order: 5,
+  },
+];
