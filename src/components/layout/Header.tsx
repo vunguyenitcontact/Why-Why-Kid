@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import LanguageToggle from "@/components/language/LanguageToggle";
 
 export default function Header() {
   return (
@@ -15,7 +18,29 @@ export default function Header() {
             </p>
           </div>
         </Link>
-        <nav className="flex items-center gap-1">
+        <div className="flex items-center gap-2">
+          <LanguageToggle />
+          <Link
+            href="/ask"
+            className="p-2 rounded-[var(--radius-kid)] hover:bg-[#FFFBEB] transition-colors"
+            aria-label="Đặt câu hỏi / Ask a Question"
+          >
+            <span className="text-xl">🦉</span>
+          </Link>
+          <Link
+            href="/daily"
+            className="p-2 rounded-[var(--radius-kid)] hover:bg-[#FDF4FF] transition-colors"
+            aria-label="Câu hỏi hôm nay / Daily Question"
+          >
+            <span className="text-xl">📅</span>
+          </Link>
+          <Link
+            href="/parents"
+            className="p-2 rounded-[var(--radius-kid)] hover:bg-[#FAF5FF] transition-colors"
+            aria-label="Bảng theo dõi của phụ huynh / Parent Dashboard"
+          >
+            <span className="text-xl">👨‍👩‍👧</span>
+          </Link>
           <Link
             href="/"
             className="p-2 rounded-[var(--radius-kid)] hover:bg-[#FFF3ED] transition-colors"
@@ -23,7 +48,7 @@ export default function Header() {
           >
             <span className="text-xl">🏠</span>
           </Link>
-        </nav>
+        </div>
       </div>
     </header>
   );

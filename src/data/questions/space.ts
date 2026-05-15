@@ -22,6 +22,16 @@ export const spaceQuestions: Question[] = [
       { id: "vocab-scatter", word: { vi: "tán xạ", en: "scatter" }, definition: { vi: "Lan ra nhiều hướng khác nhau.", en: "To spread out in many directions." }, example: { vi: "Ánh sáng xanh bị tán xạ khắp bầu trời.", en: "Blue light scatters across the sky." } },
       { id: "vocab-sunlight", word: { vi: "ánh sáng mặt trời", en: "sunlight" }, definition: { vi: "Ánh sáng đến từ Mặt Trời.", en: "Light that comes from the Sun." }, example: { vi: "Ánh sáng mặt trời giúp cây xanh lớn lên.", en: "Sunlight helps plants grow." } },
     ],
+    quiz: {
+      id: "quiz-space-001",
+      question: { vi: "Tại sao bầu trời có màu xanh?", en: "Why is the sky blue?" },
+      options: [
+        { text: { vi: "Vì nước biển phản chiếu lên", en: "Because ocean water reflects up" }, isCorrect: false },
+        { text: { vi: "Vì ánh sáng xanh bị tán xạ khắp nơi", en: "Because blue light scatters everywhere" }, isCorrect: true },
+        { text: { vi: "Vì Mặt Trời màu xanh", en: "Because the Sun is blue" }, isCorrect: false },
+      ],
+      explanation: { vi: "Ánh sáng xanh bị tán xạ nhiều nhất vì sóng ngắn và hay va chạm!", en: "Blue light scatters the most because its waves are short and bump into things a lot!" },
+    },
     illustration: { src: "/images/placeholders/placeholder-space.svg", alt: { vi: "Bầu trời xanh với tia sáng", en: "Blue sky with light rays" }, width: 600, height: 400 },
     ageRange: { min: 5, max: 10 },
     difficulty: "medium",
@@ -78,6 +88,16 @@ export const spaceQuestions: Question[] = [
       { id: "vocab-spin", word: { vi: "quay", en: "spin" }, definition: { vi: "Xoay tròn quanh một trục.", en: "To turn around in a circle." }, example: { vi: "Trái Đất quay quanh trục mỗi 24 giờ.", en: "Earth spins around its axis every 24 hours." } },
       { id: "vocab-rotate", word: { vi: "tự quay", en: "rotate" }, definition: { vi: "Quay quanh chính mình.", en: "To turn around yourself." }, example: { vi: "Trái Đất tự quay mỗi ngày.", en: "Earth rotates once each day." } },
     ],
+    quiz: {
+      id: "quiz-space-003",
+      question: { vi: "Trái Đất mất bao lâu để quay một vòng?", en: "How long does Earth take to spin once?" },
+      options: [
+        { text: { vi: "12 giờ", en: "12 hours" }, isCorrect: false },
+        { text: { vi: "24 giờ", en: "24 hours" }, isCorrect: true },
+        { text: { vi: "7 ngày", en: "7 days" }, isCorrect: false },
+      ],
+      explanation: { vi: "Trái Đất mất 24 giờ để quay hết một vòng — đó là lý do một ngày có 24 giờ!", en: "Earth takes 24 hours to spin once — that's why a day is 24 hours long!" },
+    },
     illustration: { src: "/images/placeholders/placeholder-space.svg", alt: { vi: "Ngày và đêm trên Trái Đất", en: "Day and night on Earth" }, width: 600, height: 400 },
     ageRange: { min: 4, max: 10 },
     difficulty: "easy",

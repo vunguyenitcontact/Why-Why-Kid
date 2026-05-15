@@ -1,0 +1,43 @@
+<svg viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="96" cy="96" r="92" fill="#FFF7ED" stroke="#FDBA74" stroke-width="3"/>
+  
+  <!-- Soft gradient overlay -->
+  <defs>
+    <radialGradient id="glow192" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FFEDD5" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#FFF7ED" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="96" cy="96" r="90" fill="url(#glow192)"/>
+
+  <!-- Star burst decoration -->
+  <g opacity="0.15">
+    <circle cx="48" cy="43" r="7" fill="#F97316"/>
+    <circle cx="149" cy="53" r="5" fill="#6366F1"/>
+    <circle cx="43" cy="134" r="5" fill="#10B981"/>
+    <circle cx="154" cy="129" r="6" fill="#EC4899"/>
+  </g>
+
+  <!-- Main star with cute face -->
+  <g transform="translate(96,56)">
+    <polygon points="0,-27 7,-9 27,-9 11,4 17,23 0,12 -17,23 -11,4 -27,-9 -7,-9" fill="#F97316"/>
+    <circle cx="0" cy="-3" r="8" fill="#FFF7ED"/>
+    <circle cx="-4" cy="-5" r="2.5" fill="#2D2D2D"/>
+    <circle cx="4" cy="-5" r="2.5" fill="#2D2D2D"/>
+    <path d="M-4,1 Q0,5 4,1" fill="none" stroke="#2D2D2D" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Question mark -->
+  <text x="96" y="115" text-anchor="middle" font-family="Quicksand, sans-serif" font-weight="700" font-size="30" fill="#F97316">?</text>
+
+  <!-- App name - Vietnamese -->
+  <text x="96" y="143" text-anchor="middle" font-family="Quicksand, sans-serif" font-weight="700" font-size="15" fill="#C2410C">Vì Sao Nhỉ?</text>
+
+  <!-- App name - English -->
+  <text x="96" y="160" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="600" font-size="10" fill="#9CA3AF">Why Why Kids</text>
+
+  <!-- Sparkle decorations -->
+  <text x="142" y="86" font-size="13" opacity="0.6">✨</text>
+  <text x="40" y="91" font-size="9" opacity="0.4">🌟</text>
+</svg>

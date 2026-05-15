@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { useLanguage } from "@/context/LanguageContext";
 import type { Topic } from "@/types/topic";
 
 interface TopicCardProps {
@@ -6,6 +9,12 @@ interface TopicCardProps {
 }
 
 export default function TopicCard({ topic }: TopicCardProps) {
+  const { showVi, showEn, mode } = useLanguage();
+
+  const name = mode === "en" ? topic.name.en : mode === "vi" ? topic.name.vi : topic.name.vi;
+  const subName = mode === "bilingual" ? topic.name.en : undefined;
+  const badge = mode === "en" ? "questions" : "câu hỏi";
+
   return (
     <Link
       href={`/topic/${topic.slug}`}
@@ -28,11 +37,13 @@ export default function TopicCard({ topic }: TopicCardProps) {
             className="font-[family-name:var(--font-display)] font-bold text-[length:var(--text-kid-base)]"
             style={{ color: topic.color }}
           >
-            {topic.name.vi}
+            {name}
           </h3>
-          <p className="text-xs text-[#6B7280] mt-0.5">
-            {topic.name.en}
-          </p>
+          {subName && (
+            <p className="text-xs text-[#6B7280] mt-0.5">
+              {subName}
+            </p>
+          )}
         </div>
 
         {/* Question count badge */}
@@ -40,7 +51,7 @@ export default function TopicCard({ topic }: TopicCardProps) {
           className="inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded-full text-white font-medium"
           style={{ backgroundColor: topic.color }}
         >
-          {topic.questionCount} câu hỏi
+          {topic.questionCount} {badge}
         </span>
       </div>
     </Link>

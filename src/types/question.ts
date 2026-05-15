@@ -6,6 +6,7 @@ import type {
   ImageRef,
   AudioRef,
 } from "./common";
+import type { QuizQuestion } from "./quiz";
 
 export interface VocabularyEntry {
   id: string;
@@ -34,12 +35,22 @@ export interface Question {
   funFact: BilingualText;
   vocabulary: VocabularyEntry[];
   experiment?: Experiment;
+  quiz?: QuizQuestion;
   illustration: ImageRef;
   audio?: {
     explanation?: AudioRef;
     story?: AudioRef;
     funFact?: AudioRef;
   };
+  /** Phase 7 — flat optional override fields. Take precedence over `illustration` / `audio`. */
+  imageUrl?: string;
+  imageAltVi?: string;
+  imageAltEn?: string;
+  imagePrompt?: string;
+  audioVi?: string;
+  audioEn?: string;
+  storyAudioVi?: string;
+  storyAudioEn?: string;
   ageRange: AgeRange;
   difficulty: Difficulty;
   tags: string[];
